@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 dynamic = ["version"]
 dependencies = [
     "cryptography==46.0.3",
-    "ecdsa==0.19.1",
+    "ecdsa==0.19.2",
     "mcp>=2.3",
     "websockets>=15",
 ]
